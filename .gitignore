@@ -10,9 +10,3 @@ __pycache__/
 build/
 dist/
 *.egg-info/
-paper/*.aux
-paper/*.bbl
-paper/*.blg
-paper/*.log
-paper/*.out
-paper/*.pdf

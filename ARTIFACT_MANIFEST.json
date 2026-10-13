@@ -3,7 +3,6 @@
   "artifact_status": "READY_FOR_PUBLIC_RELEASE",
   "system_case_executions": 1960,
   "case_level_receipts": 1960,
-  "source_paper_zip_sha256": "83c829598e54008d82ad476a8e5beb6574cbd4865b964756b7e6291bc989f832",
   "files": [
     {
       "path": ".env.example",
@@ -12,8 +11,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 182,
-      "sha256": "20c16e35a0cfe0e77dd7ab5b6af0bb191c3eaeb46601fad66d05b7d5203050cf"
+      "bytes": 110,
+      "sha256": "09ec960eb4338be2431d4d8fdb7c875c066ba8166206464e33175ac03acc43bc"
     },
     {
       "path": "CITATION.cff",
@@ -27,8 +26,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3667,
-      "sha256": "a3ceb7f5afbcedef9044bb1de42da8d97bc59c2b776ecc3929c76aa41ddb0001"
+      "bytes": 3495,
+      "sha256": "1057a7715f21039a5879f0849d0fda05f06d8f82acd8f61761141f81117276a1"
     },
     {
       "path": "analysis/analyze_results.py",
@@ -10194,36 +10193,6 @@
       "path": "experiments/run_matrix.py",
       "bytes": 5468,
       "sha256": "ddc68d44d05cfcea00adc23e8daf2de82a0816778eef9f27f11e0beefc5596cc"
-    },
-    {
-      "path": "paper/IEEEtran.cls",
-      "bytes": 281957,
-      "sha256": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7"
-    },
-    {
-      "path": "paper/README.md",
-      "bytes": 409,
-      "sha256": "50a54329593ac709dc657bc73555bb993f019b1bad8ad2b3d89f8a1aeebea9a6"
-    },
-    {
-      "path": "paper/figures/routebr_motivating_example_v1.png",
-      "bytes": 278824,
-      "sha256": "dc335b13ce384b617d3a6dc66f0a0e0a23bf4d519c407d40e584bdb186bd7e3c"
-    },
-    {
-      "path": "paper/figures/routebr_overview_v26.png",
-      "bytes": 1419287,
-      "sha256": "9effd3821e7db918a2135d31484d8f405c304de3f444db5f6030ba6501698dcd"
-    },
-    {
-      "path": "paper/main.tex",
-      "bytes": 63124,
-      "sha256": "4916758d635cfbc5e8f4e84fd91e8d1724ac6a256b6bb9595d75a33e75104e19"
-    },
-    {
-      "path": "paper/references.bib",
-      "bytes": 12427,
-      "sha256": "946e1af8d8d7045b8a1d779c264847f92c0a8ea35d7206ad5ca4a6a03e3f6e7b"
     },
     {
       "path": "pyproject.toml",

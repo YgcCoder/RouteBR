@@ -10,7 +10,6 @@ RouteBR is a reference implementation and reproducibility artifact for fail-clos
 - `data/`: 600 privacy-preserving synthetic scenarios, frozen SELECT/CONFIRM subsets, catalogs, rules, and validator.
 - `experiments/`: frozen prompts, credential-free API profiles, rerun scripts, and normalized case-level receipts for 1,960 system-case executions.
 - `analysis/`: result reconstruction and integrity checks.
-- `paper/`: LaTeX source and figures matching the audited manuscript. The compiled PDF is intentionally excluded because PDF build metadata contains wall-clock timestamps.
 
 ## Quick verification
 
